@@ -1,0 +1,19 @@
+# Environment and Secrets
+
+Create `.env` locally; never commit it.
+
+Required/optional variables should be documented in `.env.example`, e.g.:
+
+APP_ENV=development
+MODEL_PATH=...
+LLM_API_KEY=...
+LLM_MODEL=...
+STT_API_KEY=...
+TTS_API_KEY=...
+WEATHER_API_KEY=...
+
+Rules:
+- Read secrets through environment variables.
+- Never put secrets in Markdown docs, source code, screenshots, or git.
+- Never commit `.env`.
+- If an API is unavailable, use a graceful fallback.

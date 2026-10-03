@@ -1,0 +1,92 @@
+{
+  "Tomato___Early_blight": {
+    "symptoms": [
+      "Small, dark, necrotic lesions on older leaves",
+      "Concentric rings within the lesions (target-spot appearance)",
+      "Yellowing of tissue surrounding the spots"
+    ],
+    "actions": [
+      "Remove and destroy infected leaves immediately",
+      "Apply copper-based fungicides if recommended by local agricultural guidelines",
+      "Improve air circulation around the plants"
+    ],
+    "prevention": [
+      "Practice crop rotation (do not plant tomatoes or potatoes in the same spot consecutively)",
+      "Use drip irrigation to keep foliage dry",
+      "Stake or cage plants to keep foliage off the ground"
+    ],
+    "sources": [
+      {
+        "title": "Cornell University Extension: Early Blight of Tomato",
+        "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/early-blight-of-tomato/"
+      }
+    ]
+  },
+  "Tomato___Late_blight": {
+    "symptoms": [
+      "Large, irregularly shaped, water-soaked spots on leaves",
+      "White fungal growth on the underside of leaves during humid conditions",
+      "Dark brown, firm lesions on fruit"
+    ],
+    "actions": [
+      "Remove and bag infected plants immediately to prevent spread",
+      "Do not compost infected plant material",
+      "Contact a local extension office if severe outbreak occurs"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Ensure proper spacing to promote rapid drying of foliage",
+      "Monitor weather conditions, as late blight spreads in cool, wet weather"
+    ],
+    "sources": [
+      {
+        "title": "UMass Extension: Late Blight",
+        "url": "https://ag.umass.edu/vegetable/fact-sheets/solanaceous-late-blight"
+      }
+    ]
+  },
+  "Potato___Early_Blight": {
+    "symptoms": [
+      "Dark, sunken lesions on older leaves, often with concentric rings",
+      "Yellowing of foliage around the spots",
+      "Sunken, dry, and corky lesions on tubers"
+    ],
+    "actions": [
+      "Remove heavily infected foliage",
+      "Harvest tubers only when fully mature to minimize bruising",
+      "Apply appropriate fungicides according to local recommendations"
+    ],
+    "prevention": [
+      "Rotate crops with non-solanaceous plants",
+      "Maintain adequate soil fertility to keep plants vigorous",
+      "Irrigate early in the day so foliage dries quickly"
+    ],
+    "sources": [
+      {
+        "title": "Penn State Extension: Early Blight on Potatoes",
+        "url": "https://extension.psu.edu/potato-early-blight"
+      }
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "symptoms": [
+      "Small, powdery, cinnamon-brown pustules on both upper and lower leaf surfaces",
+      "Pustules darken to black as the plant matures",
+      "Yellowing of leaves in severe cases"
+    ],
+    "actions": [
+      "Fungicide application may be beneficial if applied early, consult local guidelines",
+      "Monitor fields regularly, especially during cool, humid weather"
+    ],
+    "prevention": [
+      "Plant rust-resistant corn hybrids",
+      "Plant early to avoid peak rust conditions later in the season"
+    ],
+    "sources": [
+      {
+        "title": "Purdue University Extension: Common Rust of Corn",
+        "url": "https://www.extension.purdue.edu/extmedia/BP/BP-82-W.pdf"
+      }
+    ]
+  }
+}

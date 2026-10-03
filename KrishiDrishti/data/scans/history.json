@@ -1,0 +1,119 @@
+[
+  {
+    "id": "236c0333-12e4-408b-9416-a6a438fad3cc",
+    "timestamp": "2026-10-01T10:00:00",
+    "image_path": "data\\scans\\images\\236c0333-12e4-408b-9416-a6a438fad3cc.jpg",
+    "crop": null,
+    "label": "Tomato___Early_blight",
+    "confidence": 0.8,
+    "status": "ok"
+  },
+  {
+    "id": "93f8e5d1-21b1-4983-a81e-fad42f6197a0",
+    "timestamp": "2026-10-03T10:00:00",
+    "image_path": "data\\scans\\images\\93f8e5d1-21b1-4983-a81e-fad42f6197a0.jpg",
+    "crop": null,
+    "label": "Tomato___Early_blight",
+    "confidence": 0.9,
+    "status": "ok"
+  },
+  {
+    "id": "04055122-f361-4c31-a2b6-8e38b925d0fa",
+    "timestamp": "2026-10-03T17:21:17.365773",
+    "image_path": "data\\scans\\images\\04055122-f361-4c31-a2b6-8e38b925d0fa.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "6707f76c-fa0d-4d9e-86dd-ce0b745b5256",
+    "timestamp": "2026-10-03T17:21:29.036777",
+    "image_path": "data\\scans\\images\\6707f76c-fa0d-4d9e-86dd-ce0b745b5256.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "c68a5d24-9f63-4bbb-8b3b-df053ff01ee4",
+    "timestamp": "2026-10-03T17:22:33.213949",
+    "image_path": "data\\scans\\images\\c68a5d24-9f63-4bbb-8b3b-df053ff01ee4.jpg",
+    "crop": "Grape",
+    "label": "Grape___Esca_(Black_Measles)",
+    "confidence": 0.3243,
+    "status": "uncertain"
+  },
+  {
+    "id": "7d65bb81-01f3-4453-ad04-3b2dc36943b4",
+    "timestamp": "2026-10-03T17:22:37.955716",
+    "image_path": "data\\scans\\images\\7d65bb81-01f3-4453-ad04-3b2dc36943b4.jpg",
+    "crop": "Grape",
+    "label": "Grape___Esca_(Black_Measles)",
+    "confidence": 0.3243,
+    "status": "uncertain"
+  },
+  {
+    "id": "46f78662-ad54-4d1f-9214-ec98e460f562",
+    "timestamp": "2026-10-03T17:22:42.632758",
+    "image_path": "data\\scans\\images\\46f78662-ad54-4d1f-9214-ec98e460f562.jpg",
+    "crop": "Grape",
+    "label": "Grape___Esca_(Black_Measles)",
+    "confidence": 0.3243,
+    "status": "uncertain"
+  },
+  {
+    "id": "6180592f-1641-43c7-a7d7-c70c081fa6ec",
+    "timestamp": "2026-10-03T17:28:42.540875",
+    "image_path": "data\\scans\\images\\6180592f-1641-43c7-a7d7-c70c081fa6ec.jpg",
+    "crop": "Grape",
+    "label": "Grape___Esca_(Black_Measles)",
+    "confidence": 0.3243,
+    "status": "uncertain"
+  },
+  {
+    "id": "2641ffa2-cd99-4629-bd39-864fcb9b29df",
+    "timestamp": "2026-10-03T17:35:01.445356",
+    "image_path": "data\\scans\\images\\2641ffa2-cd99-4629-bd39-864fcb9b29df.jpg",
+    "crop": "Grape",
+    "label": "Grape___Esca_(Black_Measles)",
+    "confidence": 0.3243,
+    "status": "uncertain"
+  },
+  {
+    "id": "9b4fe0c3-37a7-49cc-bc97-9e6388a39163",
+    "timestamp": "2026-10-03T17:48:42.811162",
+    "image_path": "data\\scans\\images\\9b4fe0c3-37a7-49cc-bc97-9e6388a39163.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "f8fea544-aa2a-45cd-bb74-9faaf6b18f05",
+    "timestamp": "2026-10-03T19:16:47.537268",
+    "image_path": "data\\scans\\images\\f8fea544-aa2a-45cd-bb74-9faaf6b18f05.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "dbdd757e-64a9-4c6e-babe-3d320b52ec17",
+    "timestamp": "2026-10-03T19:23:53.833206",
+    "image_path": "data\\scans\\images\\dbdd757e-64a9-4c6e-babe-3d320b52ec17.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "3b938d79-3da0-453e-87df-fde994f1a407",
+    "timestamp": "2026-10-03T21:26:19.302012",
+    "image_path": "data\\scans\\images\\3b938d79-3da0-453e-87df-fde994f1a407.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  }
+]

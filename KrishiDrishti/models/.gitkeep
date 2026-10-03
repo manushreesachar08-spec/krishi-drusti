@@ -1,0 +1,2 @@
+# This directory holds the trained model artifact.
+# The .pth file is git-ignored. See docs/DATA_AND_MODEL.md for training instructions.

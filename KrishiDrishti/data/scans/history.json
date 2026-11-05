@@ -115,5 +115,104 @@
     "label": "Apple___Black_rot",
     "confidence": 0.4397,
     "status": "uncertain"
+  },
+  {
+    "id": "90ad6f67-60b2-44d3-b682-ce4d2163caf8",
+    "timestamp": "2026-10-03T22:53:25.358028",
+    "image_path": "data\\scans\\images\\90ad6f67-60b2-44d3-b682-ce4d2163caf8.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "224f02d5-b885-4a10-9f19-7cd79ef96b61",
+    "timestamp": "2026-10-03T22:53:35.671253",
+    "image_path": "data\\scans\\images\\224f02d5-b885-4a10-9f19-7cd79ef96b61.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "627917fe-f670-40b3-8cc3-09a363dbb73e",
+    "timestamp": "2026-10-03T22:54:34.280223",
+    "image_path": "data\\scans\\images\\627917fe-f670-40b3-8cc3-09a363dbb73e.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "53f359fc-84ae-46c2-bb9a-f1d4ed8ea15d",
+    "timestamp": "2026-10-04T05:48:47.708268",
+    "image_path": "data\\scans\\images\\53f359fc-84ae-46c2-bb9a-f1d4ed8ea15d.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "b3bcbb17-3e57-499e-8eaa-d35b3404b229",
+    "timestamp": "2026-10-04T05:50:36.460992",
+    "image_path": "data\\scans\\images\\b3bcbb17-3e57-499e-8eaa-d35b3404b229.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "79c443fa-0e4d-47c6-9022-16a4d0ed85c4",
+    "timestamp": "2026-10-04T05:53:11.519715",
+    "image_path": "data\\scans\\images\\79c443fa-0e4d-47c6-9022-16a4d0ed85c4.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "0af90303-05e2-4982-ad24-b0ed507f3f0b",
+    "timestamp": "2026-10-01T10:00:00",
+    "image_path": "data\\scans\\images\\0af90303-05e2-4982-ad24-b0ed507f3f0b.jpg",
+    "crop": null,
+    "label": "Tomato___Early_blight",
+    "confidence": 0.8,
+    "status": "ok"
+  },
+  {
+    "id": "f20e0839-9f78-426d-ac4b-757eafe55522",
+    "timestamp": "2026-10-03T10:00:00",
+    "image_path": "data\\scans\\images\\f20e0839-9f78-426d-ac4b-757eafe55522.jpg",
+    "crop": null,
+    "label": "Tomato___Early_blight",
+    "confidence": 0.9,
+    "status": "ok"
+  },
+  {
+    "id": "fd474e7b-14a9-489b-98fe-b1cc1550216c",
+    "timestamp": "2026-11-05T12:46:37.680880",
+    "image_path": "data\\scans\\images\\fd474e7b-14a9-489b-98fe-b1cc1550216c.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "e189cd8c-fd1f-4f1e-94dd-1d5fb92084ae",
+    "timestamp": "2026-11-05T12:50:29.871915",
+    "image_path": "data\\scans\\images\\e189cd8c-fd1f-4f1e-94dd-1d5fb92084ae.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
+  },
+  {
+    "id": "d3c3a635-ab76-4886-bb31-d6fa965205fa",
+    "timestamp": "2026-11-05T12:50:53.623722",
+    "image_path": "data\\scans\\images\\d3c3a635-ab76-4886-bb31-d6fa965205fa.jpg",
+    "crop": "Apple",
+    "label": "Apple___Black_rot",
+    "confidence": 0.4397,
+    "status": "uncertain"
   }
 ]
